@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>okix.py – Projets numériques</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #0d1117;
+    color: #ffffff;
+}
+
+/* HEADER */
+header {
+    padding: 80px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #2563eb, #ffeb00);
+}
+
+header h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2em;
+    max-width: 720px;
+    margin: auto;
+    opacity: 0.95;
+}
+
+header a {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 36px;
+    background: #ffffff;
+    color: #020202;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+header a:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* SECTIONS */
+section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.card {
+    background: #161b22;
+    padding: 30px;
+    border-radius: 18px;
+    margin-bottom: 30px;
+    border-left: 4px solid #efed00;
+}
+
+.card h2 {
+    margin-top: 0;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.item {
+    background: #21262d;
+    padding: 22px;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.price {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 6px 16px;
+    background: #c8cc1b;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background: #010409;
+    color: #9ca3af;
+    font-size: 0.9em;
+}
+
+.small {
+    font-size: 0.85em;
+    color: #9ca3af;
+    margin-top: 10px;
+}
+
+.insta-link {
+    color: #f97316;
+    text-decoration: none;
+    font-weight: bold;
+}
+.insta-link:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🐍 okix.py</h1>
+    <p>
+        Projets numériques éducatifs réalisés par un jeune passionné de développement.<br>
+        Sites simples, mini-jeux et scripts Python.
+    </p>
+
+    <!-- BOUTON INSTAGRAM -->
+    <a href="https://www.instagram.com/okix.py/" target="_blank">
+        Me contacter
+    </a>
+</header>
+
+<section>
+
+<div class="card">
+<h2>👋 À propos</h2>
+<p>
+Moi c’est <strong>okix.py</strong>.  
+Je suis passionné par le développement web et Python.
+Je réalise des projets éducatifs et personnels pour apprendre, progresser
+et aider d’autres personnes à découvrir l’informatique.
+</p>
+</div>
+
+<div class="card">
+<h2>💻 Projets proposés</h2>
+
+<div class="grid">
+
+<div class="item">
+<h3>🌐 Site web simple</h3>
+<p>1 à 2 pages, portfolio ou projet scolaire</p>
+<span class="price">10 – 15 €</span>
+</div>
+
+<div class="item">
+<h3>🎮 Mini-jeu web</h3>
+<p>Quiz, memory, snake, tic-tac-toe</p>
+<span class="price">8 – 12 €</span>
+</div>
+
+<div class="item">
+<h3>🐍 Script Python</h3>
+<p>Automatisation simple, outils éducatifs</p>
+<span class="price">8 – 12 €</span>
+</div>
+
+<div class="item">
+<h3>🎨 Design simple</h3>
+<p>Logo, affiche ou visuel basique</p>
+<span class="price">5 – 8 €</span>
+</div>
+
+<div class="item">
+<h3>📚 Aide projets</h3>
+<p>HTML, CSS, Python (explications)</p>
+<span class="price">5 € / heure</span>
+</div>
+
+</div>
+</div>
+
+<div class="card">
+<h2>🛡️ Infos importantes</h2>
+<p>
+✔ Activité éducative et non commerciale<br>
+✔ Réalisé avec accord parentale <br>
+✔ Montants = participation financière conseillée<br>
+✔ Communication claire et respectueuse
+</p>
+</div>
+
+<div class="card">
+<h2>📩 Contact</h2>
+<p>
+📸 Instagram :
+<a class="insta-link" href="https://www.instagram.com/okix.py/" target="_blank">
+@okix.py
+</a><br>
+👨‍👩‍👦 Contact avec accord parental
+</p>
+
+<p class="small">
+Ce site présente des projets personnels réalisés dans un cadre éducatif.
+Aucune activité commerciale déclarée.
+</p>
+</div>
+
+</section>
+
+<footer>
+<p>© 2025 okix.py – Projets numériques éducatifs</p>
+<p class="small">développement • Autorisation parentale • Non commercial</p>
+</footer>
+
+</body>
+</html>
